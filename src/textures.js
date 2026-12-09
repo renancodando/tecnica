@@ -128,11 +128,11 @@ export function matTextures(wCm, hCm, size) {
   g.font = `800 ${px * 1.15}px ${DISPLAY}`;
   if ('fontStretch' in g) g.fontStretch = 'expanded';
   g.fillStyle = ink(0.9);
-  g.fillText('Reparo Fino', cm(3), cm(2.0));
+  g.fillText('LucasCellBH', cm(3), cm(2.0));
   if ('fontStretch' in g) g.fontStretch = 'normal';
   g.font = `500 ${px * 0.42}px ${DISPLAY}`;
   g.fillStyle = ink(0.7);
-  g.fillText('manta antiestática de bancada  ·  resiste a 500 °C  ·  modelo RF-70', cm(3), cm(2.75));
+  g.fillText('manta antiestática de bancada  ·  resiste a 500 °C  ·  LucasCellBH', cm(3), cm(2.75));
 
   // bandeja de parafusos serigrafada (onde os pentalobe pousam)
   const tx = ox + cm(5.2), ty = oy + cm(9.6);
@@ -573,7 +573,7 @@ export class ScreenCanvas {
           ['Banco', 'Não foi possível confirmar sua digital.', 'há 12 min'],
         ]
       : [
-          ['Reparo Fino', this.message || 'Seu aparelho está pronto. Garantia de 90 dias.', 'agora'],
+          ['LucasCellBH', this.message || 'Seu aparelho está pronto. Consulte as condições da garantia.', 'agora'],
           ['Mãe', 'Aleluia! Agora atende quando eu ligar.', 'há 1 min'],
         ];
     cards.forEach(([title, body, when], i) => {
