@@ -217,7 +217,7 @@ export function buildBench(scene, { textureSize }) {
     scene.add(m);
     return m;
   };
-  tape('OS 2741 — tela + bateria', 21.5, 13.5, 0.05, 9);
+  tape('LucasCellBH — tela + bateria', 21.5, 13.5, 0.05, 9);
   tape('pentalobe ×2', 9.4, 15.6, -0.04, 5);
   tape('não soprar a placa!', 17.5, -15, -0.12, 7);
 
